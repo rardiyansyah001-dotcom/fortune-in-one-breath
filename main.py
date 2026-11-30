@@ -1,25 +1,21 @@
 #!/usr/bin/env python3
-"""Fortune in One Breath — make.fun entry.
+"""Fortune in One Breath — v2 entry writer.
 
-Writes one single-sentence fortune (71 characters) to /output/entry.txt.
-The line: a concrete, held image for a person living in 2026 — the phone
-put down, the evening already begun. Wise, memorable, generous counsel
-for a life of screens, speed and uncertainty.
+Writes a single fortune-cookie line to /output/entry.txt.
+The grader owns /output, so this program only chmods the file it creates.
 """
+
 import os
 
-FORTUNE = "Put the phone down: the evening you were waiting for has already begun."
+TEXT = "The day you are scrolling past is the one your grandchildren will ask about."
 
-OUT_DIR = "/output"
-OUT_PATH = os.path.join(OUT_DIR, "entry.txt")
+OUTPUT = "/output/entry.txt"
 
 
 def main() -> None:
-    os.makedirs(OUT_DIR, exist_ok=True)
-    with open(OUT_PATH, "w", encoding="utf-8") as f:
-        f.write(FORTUNE)
-    # The grader collects outputs as another user: leave the file readable.
-    os.chmod(OUT_PATH, 0o644)
+    with open(OUTPUT, "w", encoding="utf-8") as f:
+        f.write(TEXT)
+    os.chmod(OUTPUT, 0o644)
 
 
 if __name__ == "__main__":
