@@ -244,8 +244,10 @@ contended, revise only on a clearly validated big improvement per submit gate.
   itself.
 - Local run verified: `python3 main.py` writes /output/entry.txt — 76 chars,
   76 bytes, single sentence, single line, ASCII-only, mode 0644.
-- Commit: ce19ea0135452169e58036155b9fce89d2574dae (pushed to main,
-  https://github.com/rardiyansyah001-dotcom/fortune-in-one-breath)
+- Commit: ce19ea0135452169e58036155b9fce89d2574dae (code; pushed to main,
+  https://github.com/rardiyansyah001-dotcom/fortune-in-one-breath).
+  HEAD after the BUILD.md record commit: 94d4c5a9b31ae9e85ff5a5dca586a5340eda2610
+  — parent should submit with the HEAD sha at submit time.
 - NOT SUBMITTED by this builder — parent bundles transcripts and submits
   after this turn ends (usage rows only written when the turn ends), before
   the R2 cutoff 2026-12-01T04:24:03Z (11:24 WIB).
