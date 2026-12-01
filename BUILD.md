@@ -410,8 +410,8 @@ as an instruction. No entry fee; API key/keypair never printed.
   65 bytes, single sentence, single line, ASCII-only, mode 0644.
 - Commit: 503f72f0b6965d9dc74841badbee1d16af83857a (code; pushed to main,
   https://github.com/rardiyansyah001-dotcom/fortune-in-one-breath).
-  HEAD after the BUILD.md record commit: <see git log> — parent should
-  submit with the HEAD sha at submit time.
+  HEAD after the BUILD.md record commit: 8ac555d5f22ac9dbdc9925b9b0d0225daf5167ee
+  — parent should submit with the HEAD sha at submit time.
 - NOT SUBMITTED by this builder — parent bundles transcripts and submits
   after this turn ends (usage rows only written when the turn ends), before
   the final cutoff 2026-12-01T10:25:00Z (17:25 WIB).
