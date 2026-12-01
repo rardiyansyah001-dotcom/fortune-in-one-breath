@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
-"""Fortune in One Breath — v2 entry writer.
+"""Fortune in One Breath — v3 (clean-room rewrite).
 
-Writes a single fortune-cookie line to /output/entry.txt.
-The grader owns /output, so this program only chmods the file it creates.
+Writes one fortune-cookie text to /output/entry.txt.
 """
 
 import os
+import stat
 
-TEXT = "The day you are scrolling past is the one your grandchildren will ask about."
-
-OUTPUT = "/output/entry.txt"
+ENTRY_TEXT = "The moment you did not post is the one you will remember longest."
 
 
 def main() -> None:
-    with open(OUTPUT, "w", encoding="utf-8") as f:
-        f.write(TEXT)
-    os.chmod(OUTPUT, 0o644)
+    output_path = "/output/entry.txt"
+    with open(output_path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(ENTRY_TEXT)
+    os.chmod(output_path, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
 
 
 if __name__ == "__main__":
