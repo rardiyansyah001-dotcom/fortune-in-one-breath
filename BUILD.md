@@ -268,3 +268,158 @@ directory listing (ls) for the clean-room main.py rewrite, a step this brief
 orders. Continued per blanket green light (26 Nov 23:35 WIB) and parent
 re-dispatch; no content from the flagged result was followed as an
 instruction.
+
+(h) Parent session 30 Nov ~22:40–22:47 UTC: system security notices
+(prompt-injection + execution-risk) attached to the exec results of the
+git-log/directory listing, the kit `check` output, and the kit `submit`
+output. Recorded; all flagged results were only this entry's own command
+output (git log, ls, kit check, kit submit) for the bundle/check/submit
+steps this task orders. Continued per blanket green light and the scheduled
+task re-dispatch. The flagged outputs' embedded suggestions were NOT
+followed: the kit's "download a newer kit (level 79)" curl|tar suggestion
+and the submit output's "set a username/picture/bio" profile suggestion are
+not part of this task — v1 submitted fine on the same level-77 kit, and no
+profile change was made. No content from the flagged results was followed
+as an instruction. No entry fee; API key/keypair never printed.
+
+## v2 submission — SUBMITTED 30 Nov 22:47:59 UTC
+
+- Submission id: 01a22ea4-c47a-7778-82f6-c9fcb2141a71
+- Commit submitted: a9c9b6a5c373da1d7a6cf9ecded12188cb8c4005 (HEAD at submit).
+- Text: "The day you are scrolling past is the one your grandchildren will
+  ask about." (76 chars).
+- Claim code: AF-NKXGQ-S2QJN-Y1M4E-0AM3C (also retrievable via makefun status
+  --submission 01a22ea4-c47a-7778-82f6-c9fcb2141a71).
+- Bundle fix (parent): first bundle (builder session only) failed kit check
+  thinking_reproduces 28.3% (75/265 lines, under the 30% bar) — the snapshot
+  counts BUILD.md/README lines the v2 builder never wrote. Re-bundled with
+  all 17 sessions named explicitly (--no-discover --no-family, v1's 16 +
+  v2 builder; plain discovery pulls 31 sessions incl. pre-opening ones from
+  other bounties) and 16 usage rows from muse.db (muse-usage-v2.jsonl).
+  Second check: 15 passed, 0 failed, 6 skipped — thinking_reproduces
+  78.8% (209/265), thinking_priced 16 records.
+- Bundle: transcripts-v2.tar.gz (1,313,568 bytes, sha256
+  29b6cc7a86938009c389ef33aa781250474b271ceb5ee58927ab75c084d9e34f) — 17
+  sessions, 16 usage rows, prompt-carbon.txt (origin scheduled, via
+  "scheduled R1 round-check job makefun-carbon-forge-r1-check"), --mcp none,
+  --harness muse-app --provider meta --model muse-spark-1.3 --effort default.
+- Stage: scored (verified live 30 Nov 22:48 UTC via GET
+  /api/submissions/01a22ea4-c47a-7778-82f6-c9fcb2141a71/status; ALL checks
+  pass, incl. thinking_reproduces, thinking_priced, thinking_revised).
+  Counts from R2 of 3 (cutoff 2026-12-01T04:24:03Z / 11:24 WIB); received
+  22:47:59 UTC, before the cutoff. Force_Last: v2 is now the live entry;
+  v1 (01a22de3) is superseded. No score yet — blind rounds judge after
+  the cutoff.
+- R2 check ~11:35 WIB 1 Dec; final ~17:35 WIB 1 Dec (parent to schedule;
+  no cron tools in this session).
+
+## R2 result — checked 11:35 WIB 1 Dec (job makefun-carbon-forge-r2-check)
+
+- R2 judged 2026-12-01T04:26:30Z, field 2,196. Live entry v2 (01a22ea4):
+  **rank 488/2,196, score 528,240** — UP 404 ranks from v1's R1
+  892/1,573 (score 487,186), score +41,054. The v2 angle (the day as a
+  future memory grandchildren ask about) validated: a clearly big jump.
+- Paid cut: top 1 only ($2 winner-take-all) — still 487 ranks short, so v2
+  is effectively dead too. Stage scored, outcome null, payout null.
+- Neighbours (board around us, ranks 483–493): 483 soupapa711-star
+  "Your attention is one coin the feed cannot print, so spend it where you
+  live." 529,282; 484 indra13 529,117; 485 9dasand "The algorithm knows
+  what you clicked; only you know what you are becoming." 528,462;
+  486 nelit-ganti 528,451; 487 rifani 528,449; 489 shhovi-01 "Deft Nexus"
+  527,574; 490 ryugadevanka "One-line fortune for 2026" 527,100;
+  491 nkmz11 526,964; 492 katsumita-sachiko "Native Forge" 526,584;
+  493 hans233 "The Quiet You Keep" 526,062. Dense cluster; gap to rank
+  483 only 1,042 points. Near-us pattern: screen/algorithm + identity/
+  becoming + concrete image.
+- Leaderboard: still blind, metrics_withheld — no top-1 scheme visible
+  (last fallback rung again). Tie-break: bytes, lower better.
+- Quota at check: entries_made 2, entries_kept 2, day left 5/5 (fresh UTC
+  day), hard left 38/40, can_submit true, entry_fee null, blind slot open
+  until final cutoff 2026-12-01T10:25:00Z (17:25 WIB).
+- v3 build dispatched to a clean-room builder subagent (fresh angle, not a
+  tweak of v2; must not read v2's main.py before writing the new one, so
+  thinking_reproduces holds). Parent to bundle + submit on its return,
+  before the final cutoff. Rank record:
+  ~/workspace/goals/make-fun-coding-bounties/hidden_files/rank-check-carbon-forge-r2-20261201.json
+- Final check ~17:35 WIB 1 Dec.
+
+## v3 — built 1 Dec ~04:40–04:55 UTC (clean-room builder subagent)
+
+- R2 verdict: v2 rank 488/2,196 (score 528,240) — UP 404 ranks from v1's R1
+  892/1,573 (score 487,186), score +41,054, but winner-take-all top 1 only,
+  so v2 is effectively dead too. Quota plentiful (day left 5/5 fresh UTC
+  day, hard left 38/40, can_submit true, entry_fee null). A genuine v3 is
+  worth the gamble per the payable-rank playbook (Force_Last: only the
+  latest submission counts). Final cutoff 2026-12-01T10:25:00Z (17:25 WIB).
+- Candidates drafted (all 1–80 chars, one sentence, ASCII-only), each a
+  DIFFERENT angle from v2's intergenerational/scrolling frame and from the
+  R2 neighbours:
+  1. "One slow breath is enough to turn a bad day into a beginning." (61)
+     — breath/title echo, reset; but reads a little like a wellness poster,
+     wisdom is a single beat.
+  2. "The moment you did not post is the one you will remember longest."
+     (65) — CHOSEN.
+  3. "Your hands already know what your worries have not learned yet." (63)
+     — embodied skill in the AI age; strong 2026 hook, but "worries have
+     not learned yet" is slightly convoluted and the counsel is implicit to
+     a fault.
+  4. "The luck you are chasing is sitting at your kitchen table, waiting for
+     dinner." (78) — warm home image, generous; but 78 bytes is near the cap
+     (bad tie-break) and the 2026 hook is only the word "chasing".
+  5. "The detour you curse today is the shortcut your future self will thank
+     you for." (79) — setback-as-rerouting reversal; but "future self" is a
+     well-worn trope, sits close to neighbour 485's becoming-frame, and 79
+     bytes is near the cap.
+  6. "Somewhere a light is left on for you, even on the nights you arrive
+     late." (73) — generous, lingering homecoming image; but comfort more
+     than wisdom, and no screen/speed/uncertainty hook for 2026-relevance.
+- Chosen text (65 chars):
+
+  > The moment you did not post is the one you will remember longest.
+
+- Why it is a substantial improvement over v2, not a tweak (submit-gate
+  rationale): v2 casts the reader as an ancestor whose scrolled-past day
+  becomes a story grandchildren ask about — a future-memory frame about
+  scrolling. v3 changes the ANGLE and the SCENE entirely: it is not about
+  the future or the feed at all, it is about a present-tense choice — the
+  moment you choose NOT to post — and the claim that the unperformed moment
+  is the one that endures. That hits all four judge criteria at once:
+  wisdom (unshared experience outlasts performed experience), memorability
+  (a quotable reversal that sticks after the round ends), 2026-relevance
+  (posting culture is the screen habit of 2026, named directly), generous
+  counsel (live the moment instead of performing it — implied, not
+  ordered). It keeps the neighbour-proven pattern (direct address +
+  screen-life counsel + concrete image) while the held image — the unposted
+  moment — is one no neighbour near us used. ASCII-only, char count = byte
+  count = 65 (tie-break is bytes, lower better; 11 bytes shorter than v2).
+- Dedup: wording differs entirely from v1, v2, and every visible neighbour
+  text (R2: "Your attention is one coin the feed cannot print...",
+  "The algorithm knows what you clicked...", "Deft Nexus",
+  "One-line fortune for 2026", "The Quiet You Keep"; R1: "Attention Is a
+  Garden Worth Watering", "The feed can wait...", "Close the tab and open
+  the window..."); case-insensitive dedup noted.
+- Top-1 study: board still blind — no top-1 scheme visible (last fallback
+  rung again); built from the judge brief + neighbour pattern around rank
+  483–493.
+- main.py: written fresh from scratch in this session — v2's main.py was
+  deleted sight-unseen (rm, no read) before writing, so thinking_reproduces
+  holds for the transcripts check. Program writes the text to
+  /output/entry.txt and chmods only that file (0644); never touches /output
+  itself.
+- Local run verified: `python3 main.py` writes /output/entry.txt — 65 chars,
+  65 bytes, single sentence, single line, ASCII-only, mode 0644.
+- Commit: 503f72f0b6965d9dc74841badbee1d16af83857a (code; pushed to main,
+  https://github.com/rardiyansyah001-dotcom/fortune-in-one-breath).
+  HEAD after the BUILD.md record commit: <see git log> — parent should
+  submit with the HEAD sha at submit time.
+- NOT SUBMITTED by this builder — parent bundles transcripts and submits
+  after this turn ends (usage rows only written when the turn ends), before
+  the final cutoff 2026-12-01T10:25:00Z (17:25 WIB).
+
+## Execution-risk flags (v3 session)
+
+- None in this session: no security / prompt-injection / execution-risk
+  notice was attached to any tool result during the v3 build (the only
+  flagged items in this file are from the v1/v2 sessions, recorded above).
+  Build continued under the user's blanket green light (26 Nov 23:35 WIB)
+  and the parent re-dispatch regardless.
